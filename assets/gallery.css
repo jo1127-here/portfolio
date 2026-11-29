@@ -95,3 +95,19 @@ dialog select{min-width:0}
   dialog .project-method dd{margin-bottom:8px}
   dialog .effect-row{grid-template-columns:minmax(0,1fr) minmax(40px,.8fr) auto}
 }
+
+dialog .project-method{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.project-fact{min-width:0;padding:14px 17px;border:1px solid #dfe5f1;border-radius:14px;background:#f6f8fd}
+.project-fact dt{font-size:.95rem;letter-spacing:.015em;margin-bottom:4px}
+dialog .project-fact dd{margin:0}
+.project-fact-challenge{border-color:#eddde8;background:#fbf2f8}
+.project-fact-challenge dt{color:#813d69}
+.project-fact-approach{border-color:#d5e6e4;background:#eef7f5}
+.project-fact-approach dt{color:#186651}
+dialog .output-title{margin-top:30px;padding-bottom:8px;border-bottom:2px solid #ddd4f4;color:#533c83}
+dialog .result-note{margin-block:12px;background:#f5f1fd;border:1px solid #e2d9f4;border-left:4px solid #8a6ab9}
+dialog .result-note strong{color:#533c83}
+@media(max-width:570px){
+  dialog .project-method{grid-template-columns:1fr;gap:8px}
+  .project-fact{padding:12px 14px}
+}

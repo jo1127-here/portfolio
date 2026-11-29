@@ -14,3 +14,10 @@ body{font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.6}
 .lab-project-story,.card p{font-size:inherit}
 .card label,main select,main input,main button{font-size:1rem}
 .card small,.portfolio-return{font-size:1rem}
+
+.lab-project-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-block:18px;padding:0;border:0;background:transparent}
+main .lab-project-story{background:transparent;border:0}
+.lab-project-story h2,.lab-project-story p:last-child{grid-column:1/-1}
+.lab-project-story p{margin:0;padding:13px 16px;border:1px solid #dfe5f1;border-radius:12px;background:#fff}
+.lab-project-story p:last-child{border-left:4px solid #8a6ab9;background:#f5f1fd}
+@media(max-width:570px){.lab-project-story{grid-template-columns:1fr}}
