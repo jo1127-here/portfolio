@@ -104,3 +104,7 @@ I developed the Python workflow for ECG–ICD integration, patient-level feature
 ## Data availability and responsible sharing
 
 Clinical source data are subject to PhysioNet credentialed-access requirements and applicable data use agreements. Patient-level data and derived matrices are intentionally excluded from this public repository. Access to underlying data must be obtained independently through [PhysioNet](https://physionet.org/).
+
+## Portfolio display
+
+The portfolio forest plot uses the saved model-level screening table. Its estimates describe associations between standardized T-wave amplitude and individual diagnosis indicators in the analyzed cohort. The site shows selected effects rather than individual ECG recordings or patient histories.

@@ -40,3 +40,19 @@ A single-record comparison shows clinician annotations and detector output, with
 See PhysioNet for dataset documentation, attribution and licensing. [LUDB v1.0.1](https://physionet.org/content/ludb/1.0.1/)
 
 The ECG project shows a preprocessed public LUDB Lead II excerpt with automatic peak annotations from my detector. [PhysioNet LUDB and Open Data Commons Attribution License](https://physionet.org/content/ludb/1.0.1/)
+
+## Research question and scope
+
+How accurately can an automatically generated set of P, R, and T peak annotations match clinician annotations on Lead II? The site contains a separate single-record comparison alongside the published notebook’s 200-record intermediate-detector evaluation. Their matching tolerances differ.
+
+## Limitations
+
+The evaluation covers Lead II in LUDB, and the scores depend on the matching window. Q and S markers in the example are visualization aids. The aggregate metrics cover P, R, and T peaks.
+
+## My contribution
+
+I implemented and evaluated peak detection, reviewed alignment against annotations, and visualized the detector output and its matching errors.
+
+## Data availability
+
+[PhysioNet LUDB v1.0.1](https://physionet.org/content/ludb/1.0.1/) provides the public source recordings and annotations under the Open Data Commons Attribution License. This repository contains the notebook and selected waveform figures. The full database is obtained from PhysioNet at run time.

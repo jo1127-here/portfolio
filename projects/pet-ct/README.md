@@ -18,3 +18,15 @@ The input directory should have `CT`, `PET`, and `SEG` subdirectories, each cont
 ## Example output
 
 [Open the axial four-panel figure](outputs/pet-ct-voxel-grid-alignment.png). It shows resampled CT, PET SUV, CT with the existing ground-truth lesion mask, and CT/PET fusion with the same mask. The cyan contours mark the existing labels on a shared PET-grid slice.
+
+## Research question and contribution
+
+I built a preprocessing workflow to put CT and an existing lesion mask on the PET grid so an axial slice can be inspected across modalities. The pipeline uses SimpleITK linear interpolation for CT intensities and nearest-neighbor interpolation for mask labels, then checks size, spacing, origin, and direction.
+
+## Limitations
+
+The inputs are assumed to share physical coordinates. Matching grid metadata confirms that resampling produced a common grid. Anatomical registration accuracy requires a separate assessment. The figure is a single-slice example of spatial preprocessing.
+
+## Data availability and responsible sharing
+
+The inputs are paired 3D CT, PET SUV, and existing lesion-mask volumes in NIfTI format. The notebook does not establish the exact dataset release used for the displayed example. This project publishes the alignment script and a rendered four-panel example with case labels and file metadata removed. Source volumes and patient identifiers are excluded. A local rerun requires access to the underlying image triplets.

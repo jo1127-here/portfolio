@@ -2,6 +2,8 @@
 
 Selected projects in biomedical data science, statistical modeling, and interactive visualization. Browse the [live portfolio](https://jo1127-here.github.io/portfolio/). Project directories contain their source, documentation, and shareable results.
 
+## Projects
+
 | Project | Methods | Source and results |
 | --- | --- | --- |
 | ECG–ICD association analysis | Patient random-intercept models and BH-FDR correction | [Project guide](projects/ecg-icd/README.md) · [Forest plot and screening CSV](projects/ecg-icd/outputs) |
