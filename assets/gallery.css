@@ -81,3 +81,17 @@ dialog button,dialog select{background:#f8faff}
 .hobby-karaoke{right:18%;top:38%;transform:rotate(11deg);background:#f9f2ff}
 .hobby-star{position:absolute;top:16%;right:19%;color:#7556a5;font-size:2rem}
 .alignment-workflow{max-width:650px}
+
+dialog{font-size:clamp(1.0625rem,1rem + .35vw,1.1875rem);line-height:1.6}
+dialog .detail-card>h3,dialog .detail-card>div>h2{font-size:clamp(1.85rem,5vw,2.75rem)}
+dialog .eyebrow,dialog .caption,dialog .ecg-figure figcaption,dialog output,dialog .effect-row{font-size:1rem}
+dialog .effect-scale{font-size:.875rem}
+dialog table{font-size:1rem}
+dialog td,dialog th{overflow-wrap:anywhere}
+dialog .controls{gap:10px 14px}
+dialog select{min-width:0}
+@media(max-width:570px){
+  dialog .project-method{grid-template-columns:1fr;gap:4px}
+  dialog .project-method dd{margin-bottom:8px}
+  dialog .effect-row{grid-template-columns:minmax(0,1fr) minmax(40px,.8fr) auto}
+}

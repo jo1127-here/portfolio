@@ -9,3 +9,8 @@ main .card{background:#ffffff;border:1px solid #d7ddec;border-radius:12px}
 .muted{color:#4f6264}
 input,select,button{color:#162e38;background:#f8faff;border-color:#a89d8e}
 :focus-visible{outline:2px solid #a63729;outline-offset:3px}
+
+body{font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.6}
+.lab-project-story,.card p{font-size:inherit}
+.card label,main select,main input,main button{font-size:1rem}
+.card small,.portfolio-return{font-size:1rem}
