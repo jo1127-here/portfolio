@@ -438,8 +438,7 @@ for ax in axes:
     ax.axis("off")
 
 fig.suptitle(
-    f"CT/PET Spatial Alignment "
-    f"(Axial Slice {z})",
+    "PET/CT Voxel-Grid Alignment | Axial View",
     fontsize=15,
     fontweight="bold"
 )
