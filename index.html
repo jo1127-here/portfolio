@@ -131,7 +131,8 @@
 <h3>Lab-test clustering &amp; stability</h3>
 <dl class="project-method">
 <dt>Background</dt><dd>A single patient can have many measurements of one lab test and none of another. I wanted to see whether tests that vary similarly across patients could be grouped, and whether those groups would hold up when the algorithm was rerun.</dd>
-<dt>Data</dt><dd>The original analysis used credentialed clinical lab events and a lab item dictionary. This page illustrates the revised workflow with synthetic measurement profiles.</dd>
+<dt>Data</dt><dd>The original notebooks used credentialed clinical laboratory results (<code>labevents.csv</code>) and a test dictionary (<code>d_labitems.csv</code>). Their schema matches the <a href="https://physionet.org/content/mimiciv/">MIMIC-IV hospital module</a>. The original release was not recorded.</dd>
+<dt>Data availability</dt><dd>Clinical data require authorized access through PhysioNet. The public repository contains the revised analysis code and synthetic outputs. Patient records, identifiers, and patient-level derived data are excluded.</dd>
 <dt>Aim</dt><dd>Compare candidate groups of lab tests and measure their sensitivity to random initialization.</dd>
 <dt>Challenge</dt><dd>Tests use different units and vary in how often they are ordered. Raw magnitudes and missing-data patterns can drive the distances used for clustering.</dd>
 <dt>Approach</dt><dd>I checked units, averaged repeated measurements, and filtered tests by coverage. I standardized each test across its observed patients, filled residual gaps with the test median, then clustered tests using K-means. I compared mean silhouette and pairwise adjusted Rand index across five seeds.</dd>
