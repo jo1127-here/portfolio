@@ -75,7 +75,6 @@
 <dialog id="waveform" aria-label="ECG waveform detection"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <p class="eyebrow">Signal processing</p><h3>ECG waveform detection</h3><dl class="project-method"><dt>Background</dt><dd>Automatic peak detection helps turn a continuous ECG trace into measurements for downstream analysis.</dd><dt>Data</dt><dd>PhysioNet LUDB v1.0.1, with clinician annotations on 200 12-lead recordings. I used Lead II.</dd><dt>Scope</dt><dd>The page shows two recording excerpts and aggregate results for the intermediate detector across all 200 records.</dd><dt>Aim</dt><dd>Automatically locate P, R, and T peaks and evaluate detection against clinician annotations.</dd><dt>Challenge</dt><dd>P and T peaks are less prominent than R peaks and can be hard to distinguish from noise or nearby waves.</dd><dt>Approach</dt><dd>Filtered Lead II recordings, found R peaks with Engzee and an energy-based fallback, then searched for P and T peaks in R-anchored windows.</dd></dl>
 <h3 class="output-title">Output</h3>
-<div class="result-note"><p><strong>Read the ECG outputs.</strong> Compare the clinician and detector markers in the first figure, then use the 200-record table to assess performance across recordings. R peaks had the highest F1 (98.55%) and P peaks the lowest (88.72%) in the full intermediate-detector evaluation.</p></div>
 <section aria-labelledby="ecg-example">
 <h4 id="ecg-example">Clinician annotations vs. my detector</h4>
 <figure class="ecg-figure"><a href="assets/ecg-detection-comparison.webp"><img src="assets/ecg-detection-comparison.webp" alt="Lead II ECG with clinician annotations above, detector output below, and matching counts"></a>
@@ -89,6 +88,7 @@
 <p>Lead II from every record in LUDB v1.0.1 was evaluated with the intermediate detector. Predicted P, R and T peaks were matched one-to-one to manual annotations within ±76 ms.</p>
 <table><thead><tr><th scope="col">Peak</th><th scope="col">TP</th><th scope="col">FP</th><th scope="col">FN</th><th scope="col">F1</th></tr></thead>
 <tbody><tr><th scope="row">P</th><td>1,337</td><td>276</td><td>64</td><td>88.72%</td></tr><tr><th scope="row">R</th><td>1,801</td><td>23</td><td>30</td><td>98.55%</td></tr><tr><th scope="row">T</th><td>1,509</td><td>104</td><td>133</td><td>92.72%</td></tr></tbody></table>
+<p class="result-note">Across the 200 recordings, the intermediate detector achieved its highest F1 for R peaks (98.55%) and its lowest for P peaks (88.72%).</p>
 </section>
 <div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/ecg-waveform">GitHub project</a></div>
 <div class="related-project"><a href="#ecg-icd">See how T-wave features are used in association models</a></div></article></dialog>
