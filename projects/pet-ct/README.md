@@ -14,3 +14,7 @@ python pet_ct_alignment.py /path/to/imaging-root
 ```
 
 The input directory should have `CT`, `PET`, and `SEG` subdirectories, each containing the same case folder name. The expected filenames are `body_ct.nii.gz`, `body_suv.nii.gz`, and `body_seg.nii.gz`, respectively. The script selects the first case available across all three modalities.
+
+## Example output
+
+[Open the axial four-panel figure](outputs/pet-ct-voxel-grid-alignment.png). It shows resampled CT, PET SUV, CT with the existing ground-truth lesion mask, and CT/PET fusion with the same mask. The cyan contours mark the existing labels on a shared PET-grid slice.
