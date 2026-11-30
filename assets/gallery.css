@@ -137,3 +137,18 @@ dialog .detail-card>h3:not(.output-title),dialog .detail-card>div>h2{font-size:c
 
 .pet-ct-output img{max-width:1120px}
 .project-tile[data-project="pet-ct"] img{object-fit:scale-down;background:#10141c}
+
+#intro{scroll-margin-top:88px}
+.site-nav{padding-block:13px}
+.site-nav .nav-links{gap:4px;justify-content:flex-end}
+.site-nav .nav-links a{padding:6px 10px;border-radius:8px;color:#454064;text-decoration:none;font-size:1rem;font-weight:650}
+.site-nav .nav-links a:hover,.site-nav .nav-links a:focus-visible{background:#ebe5f7;color:#4e3280}
+.site-nav .nav-links .nav-github{background:#ece7fa;color:#50367d}
+.journey-list .research-keywords{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.journey-list .research-keywords li{display:block;margin:0;padding:3px 9px;border:1px solid #ded5ef;border-radius:999px;background:#f2edfa;color:#543c78;font-size:.9rem;line-height:1.45}
+@media(max-width:570px){
+  .site-nav{align-items:flex-start;gap:5px}
+  .site-nav .nav-links{gap:2px}
+  .site-nav .nav-links a{padding:4px 7px;font-size:.95rem}
+  #intro,#resume,#portfolio,#skills{scroll-margin-top:105px}
+}
