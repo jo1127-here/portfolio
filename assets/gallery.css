@@ -120,3 +120,11 @@ dialog select{min-width:0}
 .gallery h2,.resume-section h2{font-size:clamp(2.1rem,4.6vw,3.45rem);line-height:1.08}
 .project-group>h3,.journey-group{font-size:clamp(1.6rem,2.4vw,2rem)}
 dialog .detail-card>h3:not(.output-title),dialog .detail-card>div>h2{font-size:clamp(2rem,4.5vw,3rem);line-height:1.05}
+
+#skills{scroll-margin-top:88px}
+.skills-section{border-bottom:0}
+.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.skills-grid h3{margin:0 0 12px;font:500 clamp(1.35rem,2.3vw,1.75rem)/1.2 Fraunces,Georgia,serif;color:#624293}
+.skills-grid ul{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
+.skills-grid li{padding:7px 13px;border:1px solid var(--edge);border-radius:10px;background:var(--panel);color:var(--ink);font-size:clamp(1rem,1.7vw,1.125rem);line-height:1.35}
+@media(max-width:570px){.skills-grid{grid-template-columns:1fr;gap:20px}}
