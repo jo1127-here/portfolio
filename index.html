@@ -41,11 +41,11 @@
 <div class="tile-copy"><p class="eyebrow">Signal processing</p><h3>ECG Waveform Detection</h3><p>Automatically annotated P, R, and T peaks in ECG signals.</p></div>
 </a>
 <a class="project-tile" href="#pet-ct" data-project="pet-ct">
-<img src="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-fusion-preview.png" alt="Aligned PET/CT fusion with ground-truth lesion contours" width="173" height="173">
+<img src="projects/pet-ct-alignment/outputs/pet-ct-fusion.png" alt="Aligned PET/CT fusion with ground-truth lesion contours" width="173" height="173">
 <div class="tile-copy"><p class="eyebrow">Medical imaging</p><h3>Positron Emission Tomography and Computed Tomography Alignment</h3><p>Resampled CT and an existing lesion mask onto the PET voxel grid.</p></div>
 </a>
 <a class="project-tile" href="#lab-clustering" data-project="lab-clustering">
-<img src="projects/laboratory-test-clustering-and-stability/outputs/laboratory-test-clustering-stability-diagnostics.png" alt="Silhouette and adjusted Rand index plots from the synthetic clustering demonstration" width="1440" height="640" style="object-fit:contain;background:#f5f7fd">
+<img src="projects/lab-clustering/outputs/cluster-diagnostics.png" alt="Silhouette and adjusted Rand index plots from the synthetic clustering demonstration" width="1440" height="640" style="object-fit:contain;background:#f5f7fd">
 <div class="tile-copy"><p class="eyebrow">Clinical data · Exploratory analysis</p><h3>Laboratory Test Clustering and Stability</h3><p>Compared how consistently lab tests group together across K-means runs.</p></div>
 </a>
 </div></section>
@@ -55,11 +55,11 @@
 <img src="assets/lab.webp" alt="UMAP plot of bulletin passages colored by topic" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 8 · Text</p><h3>Mapping Topics in a University Bulletin</h3><p>Turned a university bulletin into an interactive map of related passages.</p></div>
 </a>
-<a class="project-tile" href="projects/visualizing-commercial-transactions-over-time/interactive-visualization/index.html">
+<a class="project-tile" href="projects/transaction-network/visualization/index.html">
 <img src="assets/lab7-network.webp" alt="Daily commercial transactions shown as a network of companies" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 7 · Networks</p><h3>Visualizing Commercial Transactions over Time</h3><p>Built a time slider and playback to explore 60 days of company transactions.</p></div>
 </a>
-<a class="project-tile" href="projects/mapping-the-global-economy/interactive-visualization/index.html">
+<a class="project-tile" href="projects/global-gdp-map/visualization/index.html">
 <img src="assets/lab9-map.webp" alt="World choropleth of GDP across the included economies" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 9 · Geography</p><h3>Mapping the Global Economy</h3><p>Built a linked map and cartogram to compare GDP across 50 economies.</p></div>
 </a></div>
@@ -141,9 +141,9 @@
 </article></dialog>
 <dialog id="pet-ct" aria-label="Positron Emission Tomography and Computed Tomography Alignment"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <p class="eyebrow">Medical imaging</p><h3>Positron Emission Tomography and Computed Tomography Alignment</h3><p class="project-highlight">Resampled 3D CT and an existing lesion mask onto the PET reference grid and checked the output geometry before visualizing a shared axial slice.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/positron-emission-tomography-and-computed-tomography-alignment">GitHub project</a></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/pet-ct-alignment">GitHub project</a></div>
 <h3 class="output-title">Output</h3>
-<figure class="ecg-figure pet-ct-output"><a href="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-voxel-grid-alignment.png"><img src="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-voxel-grid-alignment.png" width="748" height="208" alt="Four axial views on the PET grid showing aligned CT, PET SUV, CT with ground-truth lesion contours, and CT/PET fusion with those contours"></a><figcaption>The four views share a slice on the PET grid: resampled CT, PET SUV, CT with the existing ground-truth mask, and CT/PET fusion with that mask. The SUV scale represents uptake. The cyan outline marks the existing lesion mask.</figcaption></figure>
+<figure class="ecg-figure pet-ct-output"><a href="projects/pet-ct-alignment/outputs/pet-ct-alignment.png"><img src="projects/pet-ct-alignment/outputs/pet-ct-alignment.png" width="748" height="208" alt="Four axial views on the PET grid showing aligned CT, PET SUV, CT with ground-truth lesion contours, and CT/PET fusion with those contours"></a><figcaption>The four views share a slice on the PET grid: resampled CT, PET SUV, CT with the existing ground-truth mask, and CT/PET fusion with that mask. The SUV scale represents uptake. The cyan outline marks the existing lesion mask.</figcaption></figure>
 <div class="result-note"><p><strong>Validation from an alignment run.</strong> The output CT and lesion mask both matched the PET geometry. The mask contained <strong>1,299 nonzero voxels</strong> before and after resampling in this example.</p></div>
 
 <h3 class="output-title">Project details</h3>
@@ -151,7 +151,7 @@
 <div class="related-project"><a href="#waveform">Explore another biomedical workflow</a></div></article></dialog>
 <dialog id="lab" aria-label="Mapping Topics in a University Bulletin"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <div><p class="eyebrow">Interactive visualization · STATS 401</p><h2>Mapping Topics in a University Bulletin</h2><p class="project-highlight">Mapped 981 bulletin passages into a searchable, interactive view of related topics.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/mapping-topics-in-a-university-bulletin">GitHub project</a><a href="projects/mapping-topics-in-a-university-bulletin/interactive-visualization/index.html">Open full interactive Lab 8</a></div></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/bulletin-topics">GitHub project</a><a href="projects/bulletin-topics/visualization/index.html">Open full interactive Lab 8</a></div></div>
 <h3 class="output-title">Output</h3>
 <div class="plot"><div class="controls"><label for="topic">Topic</label><select id="topic"><option value="all">All topics</option></select></div><canvas id="umap" role="img" aria-label="UMAP projection of bulletin passages colored by cluster"></canvas><output id="topic-info"></output><p class="caption">Each point represents one passage. Coordinates come from the published Lab 8 visualization.</p></div>
 <p class="result-note">Select a topic and hover over a point to see its cluster. Nearby points suggest similarity in the 2D projection. The full Lab 8 page lets you inspect each passage and its neighbors in embedding space.</p>
@@ -160,7 +160,7 @@
 <div class="related-project"><a href="#markets">Explore model estimates on market data</a></div></article></dialog>
 <dialog id="markets" aria-label="Modeling Standard &amp; Poor’s 500 Returns"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <div><p class="eyebrow">Financial time series · STATS 302</p><h2>Modeling Standard &amp; Poor’s 500 Returns</h2><p class="project-highlight">Compared coefficient estimates from Graphical RICA and cross-moment models for S&amp;P 500 returns.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/modeling-standard-and-poors-500-returns">GitHub project</a></div><p class="caption">The unknown-graph check did not identify the full graph. The coefficients are exploratory and depend on the model assumptions.</p></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/sp500-modeling">GitHub project</a></div><p class="caption">The unknown-graph check did not identify the full graph. The coefficients are exploratory and depend on the model assumptions.</p></div>
 <h3 class="output-title">Output</h3>
 <div class="plot effect-chart"><h4>Selected coefficient estimates</h4><details open><summary>Graphical RICA · lagged inputs</summary><div class="effect-row"><span>10Y yield</span><span class="effect-track" aria-hidden="true"><i class="positive" style="left:50.00%;width:49.31%"></i></span><span>+0.986</span></div>
 <div class="effect-row"><span>13-week yield</span><span class="effect-track" aria-hidden="true"><i class="positive" style="left:50.00%;width:49.13%"></i></span><span>+0.983</span></div>
@@ -181,10 +181,10 @@
 <article class="card detail-card">
 <p class="eyebrow">Clinical data · Exploratory analysis</p>
 <h3>Laboratory Test Clustering and Stability</h3><p class="project-highlight">Built a workflow to compare lab-test clusters across five random seeds. The published diagnostic figure uses synthetic data.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/laboratory-test-clustering-and-stability">GitHub project</a></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/lab-clustering">GitHub project</a></div>
 
 <h3 class="output-title">Output</h3>
-<figure class="ecg-figure"><img src="projects/laboratory-test-clustering-and-stability/outputs/laboratory-test-clustering-stability-diagnostics.png" width="1440" height="640" alt="Synthetic example comparing silhouette and agreement across five random seeds, with three clusters selected by mean silhouette">
+<figure class="ecg-figure"><img src="projects/lab-clustering/outputs/cluster-diagnostics.png" width="1440" height="640" alt="Synthetic example comparing silhouette and agreement across five random seeds, with three clusters selected by mean silhouette">
 <figcaption>Synthetic example. Three clusters achieved the highest mean silhouette in this run. ARI measures agreement across seeds on the same input matrix. The revised clinical analysis has yet to be rerun.</figcaption></figure>
 
 <h3 class="output-title">Project details</h3>

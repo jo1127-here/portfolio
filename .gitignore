@@ -2,8 +2,8 @@ __pycache__/
 .ipynb_checkpoints/
 projects/ecg-diagnosis-associations/Data/
 projects/ecg-diagnosis-associations/icd_screening_results/
-projects/modeling-standard-and-poors-500-returns/causal_feature_matrix.csv
-projects/modeling-standard-and-poors-500-returns/standard_and_poors_500_coefficient_comparison.csv
-projects/mapping-topics-in-a-university-bulletin/interactive-visualization/full_corpus/minilm_embeddings.npy
-projects/mapping-topics-in-a-university-bulletin/interactive-visualization/full_corpus/embedding_input_sha256.txt
-projects/mapping-topics-in-a-university-bulletin/interactive-visualization/full_corpus/passages.json
+projects/sp500-modeling/causal_feature_matrix.csv
+projects/sp500-modeling/sp500_coefficients.csv
+projects/bulletin-topics/visualization/full_corpus/minilm_embeddings.npy
+projects/bulletin-topics/visualization/full_corpus/embedding_input_sha256.txt
+projects/bulletin-topics/visualization/full_corpus/passages.json
