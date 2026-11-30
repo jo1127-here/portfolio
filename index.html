@@ -12,7 +12,7 @@
 <style>
 .effect-chart{display:grid;gap:8px}.effect-chart h4{margin:0;color:var(--ink)}.effect-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(65px,1fr) 3.55rem;gap:8px;align-items:center;font: .82rem/1.3 ui-monospace,monospace}.effect-track{position:relative;height:9px;border-radius:5px;background:linear-gradient(90deg,#263548 49.5%,#aab9cb 49.5% 50.5%,#263548 50.5%)}.effect-track i{position:absolute;top:1px;height:7px;background:var(--mint);border-radius:4px}.effect-track i.negative{background:var(--pink)}.effect-scale{display:flex;justify-content:space-between;margin:0 3.7rem 0 auto;width:calc(50% - 1.85rem);font:.75rem ui-monospace,monospace;color:var(--muted)}.effect-chart details+details{margin-top:6px}.effect-chart summary{margin-bottom:8px}
 </style>
-<link rel="stylesheet" href="assets/gallery.css?v=native-figures">
+<link rel="stylesheet" href="assets/gallery.css?v=expanded-imaging">
 </head>
 <body>
 <nav class="site-nav" aria-label="Main navigation"><a class="name" href="#top">Jo.</a><div><a href="#portfolio">Projects</a><a href="#skills">Skills</a><a href="#resume">Experience</a><a href="https://github.com/jo1127-here">GitHub</a></div></nav>
@@ -41,11 +41,11 @@
 <div class="tile-copy"><p class="eyebrow">Signal processing</p><h3>Electrocardiogram Waveform Detection</h3><p>Automatically annotated P, R, and T peaks in ECG signals.</p></div>
 </a>
 <a class="project-tile" href="#pet-ct" data-project="pet-ct">
-<img src="projects/pet-ct/outputs/pet-ct-fusion-preview.png" alt="Aligned PET/CT fusion with ground-truth lesion contours" width="173" height="173">
+<img src="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-fusion-preview.png" alt="Aligned PET/CT fusion with ground-truth lesion contours" width="173" height="173">
 <div class="tile-copy"><p class="eyebrow">Medical imaging</p><h3>Positron Emission Tomography and Computed Tomography Alignment</h3><p>Resampled CT and an existing lesion mask onto the PET voxel grid.</p></div>
 </a>
 <a class="project-tile" href="#lab-clustering" data-project="lab-clustering">
-<img src="projects/lab-test-clustering/outputs/cluster-diagnostics.png" alt="Silhouette and adjusted Rand index plots from the synthetic clustering demonstration" width="1440" height="640" style="object-fit:contain;background:#f5f7fd">
+<img src="projects/laboratory-test-clustering-and-stability/outputs/laboratory-test-clustering-stability-diagnostics.png" alt="Silhouette and adjusted Rand index plots from the synthetic clustering demonstration" width="1440" height="640" style="object-fit:contain;background:#f5f7fd">
 <div class="tile-copy"><p class="eyebrow">Clinical data · Exploratory analysis</p><h3>Laboratory Test Clustering and Stability</h3><p>Compared how consistently lab tests group together across K-means runs.</p></div>
 </a>
 </div></section>
@@ -55,11 +55,11 @@
 <img src="assets/lab.webp" alt="UMAP plot of bulletin passages colored by topic" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 8 · Text</p><h3>Mapping Topics in a University Bulletin</h3><p>Turned a university bulletin into an interactive map of related passages.</p></div>
 </a>
-<a class="project-tile" href="projects/stats401-lab7/lab7/index.html">
+<a class="project-tile" href="projects/visualizing-commercial-transactions-over-time/interactive-visualization/index.html">
 <img src="assets/lab7-network.webp" alt="Daily commercial transactions shown as a network of companies" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 7 · Networks</p><h3>Visualizing Commercial Transactions over Time</h3><p>Built a time slider and playback to explore 60 days of company transactions.</p></div>
 </a>
-<a class="project-tile" href="projects/stats401-lab9/lab9/index.html">
+<a class="project-tile" href="projects/mapping-the-global-economy/interactive-visualization/index.html">
 <img src="assets/lab9-map.webp" alt="World choropleth of GDP across the included economies" width="900" height="517">
 <div class="tile-copy"><p class="eyebrow">Lab 9 · Geography</p><h3>Mapping the Global Economy</h3><p>Built a linked map and cartogram to compare GDP across 50 economies.</p></div>
 </a></div>
@@ -109,7 +109,7 @@
 </section>
 <dialog id="ecg-icd" aria-label="Electrocardiogram Features and Diagnosis Associations"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <div><p class="eyebrow">Clinical statistics</p><h2>Electrocardiogram Features and Diagnosis Associations</h2><p class="project-highlight">Screened diagnosis associations with standardized T-wave amplitude using mixed-effects models and false-discovery-rate correction.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/ecg-icd">GitHub project</a></div><p id="forest-summary" class="caption"></p></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/electrocardiogram-features-and-diagnosis-associations">GitHub project</a></div><p id="forest-summary" class="caption"></p></div>
 <h3 class="output-title">Output</h3>
 <div class="plot"><div class="controls"><label for="forest-filter">Display</label><select id="forest-filter"><option value="all">Top 10 by absolute effect</option><option value="fdr">BH-FDR q &lt; 0.05</option></select></div><canvas id="forest" role="img" aria-label="Forest plot of standardized coefficients and 95 percent confidence intervals"></canvas><output id="forest-info">Hover over a row for its estimate and adjusted q-value.</output><details><summary>Read estimates as a table</summary><table><thead><tr><th>ICD-9</th><th>Estimate</th><th>95% CI</th><th>q</th></tr></thead><tbody id="forest-table"></tbody></table></details></div>
 <p class="result-note">Dots show estimated differences in standardized T-wave amplitude. Horizontal lines are 95% confidence intervals. Use the filter to see which estimates passed the false-discovery-rate threshold. These are associations in the analyzed records.</p>
@@ -118,15 +118,15 @@
 <div class="related-project"><a href="#waveform">See how P and T peaks are located</a></div></article></dialog>
 <dialog id="waveform" aria-label="Electrocardiogram Waveform Detection"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <p class="eyebrow">Signal processing</p><h3>Electrocardiogram Waveform Detection</h3><p class="project-highlight">Evaluated P, R, and T peak detection across 200 LUDB recordings. R-peak F1 reached 98.55% for the intermediate detector.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/ecg-waveform">GitHub project</a></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/electrocardiogram-waveform-detection">GitHub project</a></div>
 <h3 class="output-title">Output</h3>
 <section aria-labelledby="ecg-example">
 <h4 id="ecg-example">Clinician annotations vs. my detector</h4>
-<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/ecg-detection-comparison.webp" target="_blank" rel="noopener"><img src="assets/ecg-detection-comparison.webp" alt="Lead II ECG with clinician annotations above, detector output below, and matching counts"></a></div>
-<figcaption><a class="waveform-full-link" href="assets/ecg-detection-comparison.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> Single-record comparison. Within ±75 ms, the detector matched 18 P/R/T peaks, with one false positive and one missed peak, both for the T wave.</figcaption></figure>
+<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/electrocardiogram_detector_and_clinician_comparison.webp" target="_blank" rel="noopener"><img src="assets/electrocardiogram_detector_and_clinician_comparison.webp" alt="Lead II ECG with clinician annotations above, detector output below, and matching counts"></a></div>
+<figcaption><a class="waveform-full-link" href="assets/electrocardiogram_detector_and_clinician_comparison.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> Single-record comparison. Within ±75 ms, the detector matched 18 P/R/T peaks, with one false positive and one missed peak, both for the T wave.</figcaption></figure>
 <h4>Unfiltered ECG · clinician annotations only</h4>
-<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/ecg-raw-clinician.webp" target="_blank" rel="noopener"><img src="assets/ecg-raw-clinician.webp" alt="Unfiltered Lead II ECG with clinician-marked P, R and T peaks"></a></div>
-<figcaption><a class="waveform-full-link" href="assets/ecg-raw-clinician.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> A separate unfiltered recording, shown with clinician annotations only. <a href="https://physionet.org/content/ludb/1.0.1/">PhysioNet LUDB · source and license</a>.</figcaption></figure>
+<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" target="_blank" rel="noopener"><img src="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" alt="Unfiltered Lead II ECG with clinician-marked P, R and T peaks"></a></div>
+<figcaption><a class="waveform-full-link" href="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> A separate unfiltered recording, shown with clinician annotations only. <a href="https://physionet.org/content/ludb/1.0.1/">PhysioNet LUDB · source and license</a>.</figcaption></figure>
 </section>
 <section class="related-project" aria-labelledby="ecg-cohort">
 <h4 id="ecg-cohort">Full LUDB evaluation · 200 records</h4>
@@ -141,9 +141,9 @@
 </article></dialog>
 <dialog id="pet-ct" aria-label="Positron Emission Tomography and Computed Tomography Alignment"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <p class="eyebrow">Medical imaging</p><h3>Positron Emission Tomography and Computed Tomography Alignment</h3><p class="project-highlight">Resampled 3D CT and an existing lesion mask onto the PET reference grid and checked the output geometry before visualizing a shared axial slice.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/pet-ct">GitHub project</a></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/positron-emission-tomography-and-computed-tomography-alignment">GitHub project</a></div>
 <h3 class="output-title">Output</h3>
-<figure class="ecg-figure pet-ct-output"><a href="projects/pet-ct/outputs/pet-ct-voxel-grid-alignment.png"><img src="projects/pet-ct/outputs/pet-ct-voxel-grid-alignment.png" width="748" height="208" alt="Four axial views on the PET grid showing aligned CT, PET SUV, CT with ground-truth lesion contours, and CT/PET fusion with those contours"></a><figcaption>The four views share a slice on the PET grid: resampled CT, PET SUV, CT with the existing ground-truth mask, and CT/PET fusion with that mask. The SUV scale represents uptake. The cyan outline marks the existing lesion mask.</figcaption></figure>
+<figure class="ecg-figure pet-ct-output"><a href="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-voxel-grid-alignment.png"><img src="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-voxel-grid-alignment.png" width="748" height="208" alt="Four axial views on the PET grid showing aligned CT, PET SUV, CT with ground-truth lesion contours, and CT/PET fusion with those contours"></a><figcaption>The four views share a slice on the PET grid: resampled CT, PET SUV, CT with the existing ground-truth mask, and CT/PET fusion with that mask. The SUV scale represents uptake. The cyan outline marks the existing lesion mask.</figcaption></figure>
 <div class="result-note"><p><strong>Validation from an alignment run.</strong> The output CT and lesion mask both matched the PET geometry. The mask contained <strong>1,299 nonzero voxels</strong> before and after resampling in this example.</p></div>
 
 <h3 class="output-title">Project details</h3>
@@ -151,7 +151,7 @@
 <div class="related-project"><a href="#waveform">Explore another biomedical workflow</a></div></article></dialog>
 <dialog id="lab" aria-label="Mapping Topics in a University Bulletin"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <div><p class="eyebrow">Interactive visualization · STATS 401</p><h2>Mapping Topics in a University Bulletin</h2><p class="project-highlight">Mapped 981 bulletin passages into a searchable, interactive view of related topics.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/stats401-lab8">GitHub project</a><a href="projects/stats401-lab8/lab8/index.html">Open full interactive Lab 8</a></div></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/mapping-topics-in-a-university-bulletin">GitHub project</a><a href="projects/mapping-topics-in-a-university-bulletin/interactive-visualization/index.html">Open full interactive Lab 8</a></div></div>
 <h3 class="output-title">Output</h3>
 <div class="plot"><div class="controls"><label for="topic">Topic</label><select id="topic"><option value="all">All topics</option></select></div><canvas id="umap" role="img" aria-label="UMAP projection of bulletin passages colored by cluster"></canvas><output id="topic-info"></output><p class="caption">Each point represents one passage. Coordinates come from the published Lab 8 visualization.</p></div>
 <p class="result-note">Select a topic and hover over a point to see its cluster. Nearby points suggest similarity in the 2D projection. The full Lab 8 page lets you inspect each passage and its neighbors in embedding space.</p>
@@ -160,7 +160,7 @@
 <div class="related-project"><a href="#markets">Explore model estimates on market data</a></div></article></dialog>
 <dialog id="markets" aria-label="Modeling Standard &amp; Poor’s 500 Returns"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
 <div><p class="eyebrow">Financial time series · STATS 302</p><h2>Modeling Standard &amp; Poor’s 500 Returns</h2><p class="project-highlight">Compared coefficient estimates from Graphical RICA and cross-moment models for S&amp;P 500 returns.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/stats302">GitHub project</a></div><p class="caption">The unknown-graph check did not identify the full graph. The coefficients are exploratory and depend on the model assumptions.</p></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/modeling-standard-and-poors-500-returns">GitHub project</a></div><p class="caption">The unknown-graph check did not identify the full graph. The coefficients are exploratory and depend on the model assumptions.</p></div>
 <h3 class="output-title">Output</h3>
 <div class="plot effect-chart"><h4>Selected coefficient estimates</h4><details open><summary>Graphical RICA · lagged inputs</summary><div class="effect-row"><span>10Y yield</span><span class="effect-track" aria-hidden="true"><i class="positive" style="left:50.00%;width:49.31%"></i></span><span>+0.986</span></div>
 <div class="effect-row"><span>13-week yield</span><span class="effect-track" aria-hidden="true"><i class="positive" style="left:50.00%;width:49.13%"></i></span><span>+0.983</span></div>
@@ -181,10 +181,10 @@
 <article class="card detail-card">
 <p class="eyebrow">Clinical data · Exploratory analysis</p>
 <h3>Laboratory Test Clustering and Stability</h3><p class="project-highlight">Built a workflow to compare lab-test clusters across five random seeds. The published diagnostic figure uses synthetic data.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/lab-test-clustering">GitHub project</a></div>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/laboratory-test-clustering-and-stability">GitHub project</a></div>
 
 <h3 class="output-title">Output</h3>
-<figure class="ecg-figure"><img src="projects/lab-test-clustering/outputs/cluster-diagnostics.png" width="1440" height="640" alt="Synthetic example comparing silhouette and agreement across five random seeds, with three clusters selected by mean silhouette">
+<figure class="ecg-figure"><img src="projects/laboratory-test-clustering-and-stability/outputs/laboratory-test-clustering-stability-diagnostics.png" width="1440" height="640" alt="Synthetic example comparing silhouette and agreement across five random seeds, with three clusters selected by mean silhouette">
 <figcaption>Synthetic example. Three clusters achieved the highest mean silhouette in this run. ARI measures agreement across seeds on the same input matrix. The revised clinical analysis has yet to be rerun.</figcaption></figure>
 
 <h3 class="output-title">Project details</h3>

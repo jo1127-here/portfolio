@@ -135,5 +135,5 @@ dialog .detail-card>h3:not(.output-title),dialog .detail-card>div>h2{font-size:c
 .waveform-pan img{min-width:920px}
 .waveform-full-link{display:inline-block;margin-right:.5em;font-weight:650}
 
-.pet-ct-output img{max-width:748px}
+.pet-ct-output img{max-width:1120px}
 .project-tile[data-project="pet-ct"] img{object-fit:scale-down;background:#10141c}
