@@ -1,4 +1,4 @@
-# STATS 401 Lab 8 · Semantic map of a university bulletin
+# Mapping Topics in a University Bulletin
 
 Explore passages from the 2023–24 Duke Kunshan University undergraduate bulletin in the [interactive lab](lab8/index.html). It includes a UMAP map, a topic-by-section matrix, and passage-level nearest neighbors.
 

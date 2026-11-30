@@ -1,4 +1,4 @@
-# Lab-Test Clustering & Stability
+# Laboratory Test Clustering and Stability
 
 This exploratory project groups laboratory tests by their patient-level measurement profiles and checks how sensitive the groups are to K-means initialization. Each observation in the clustering model is a **laboratory test**.
 

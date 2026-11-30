@@ -1,4 +1,4 @@
-# ECG Waveform Detection on LUDB
+# Electrocardiogram Waveform Detection
 
 ## Project stage
 

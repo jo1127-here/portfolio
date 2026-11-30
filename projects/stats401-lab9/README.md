@@ -1,4 +1,4 @@
-# STATS 401 Lab 9 · Mapping the global economy
+# Mapping the Global Economy
 
 The [interactive lab](lab9/index.html) links a GDP choropleth and a circle cartogram for the 50 included economies. Use the country selector to highlight an economy in both views, or switch the choropleth between linear and logarithmic color scales.
 

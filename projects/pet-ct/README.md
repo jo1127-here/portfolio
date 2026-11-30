@@ -1,4 +1,4 @@
-# PET/CT Spatial Alignment
+# Positron Emission Tomography and Computed Tomography Alignment
 
 A Python workflow for visualizing aligned CT, PET SUV, and lesion segmentation. The script uses SimpleITK to resample CT with linear interpolation and lesion labels with nearest-neighbor interpolation, using PET as the reference grid. It checks the output geometry and displays the axial slice with the largest segmented lesion area.
 
