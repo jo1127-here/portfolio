@@ -128,3 +128,6 @@ dialog .detail-card>h3:not(.output-title),dialog .detail-card>div>h2{font-size:c
 .skills-grid ul{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
 .skills-grid li{padding:7px 13px;border:1px solid var(--edge);border-radius:10px;background:var(--panel);color:var(--ink);font-size:clamp(1rem,1.7vw,1.125rem);line-height:1.35}
 @media(max-width:570px){.skills-grid{grid-template-columns:1fr;gap:20px}}
+
+.journey-undated{grid-column:2}
+@media(max-width:570px){.journey-undated{grid-column:1}}
