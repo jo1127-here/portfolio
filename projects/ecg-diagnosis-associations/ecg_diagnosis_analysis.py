@@ -435,7 +435,7 @@ results = results.sort_values(
 )
 
 results.to_csv(
-    OUTPUT_DIR / "diagnosis_association_mixed_effects_screening.csv",
+    OUTPUT_DIR / "diagnosis_screening.csv",
     index=False
 )
 

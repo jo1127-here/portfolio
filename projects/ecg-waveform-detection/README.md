@@ -1,4 +1,4 @@
-# Electrocardiogram Waveform Detection
+# ECG Waveform Detection
 
 ## Project stage
 
@@ -33,7 +33,7 @@ A single-record comparison shows clinician annotations and detector output, with
 ## Run the notebook
 
 1. Install the dependencies with `python -m pip install -r requirements.txt`.
-2. Run `jupyter lab`, open [the notebook](notebooks/electrocardiogram_waveform_detection_and_ludb_evaluation.ipynb), and run all cells in order.
+2. Run `jupyter lab`, open [the notebook](notebooks/ecg_waveform_detection.ipynb), and run all cells in order.
 3. The notebook downloads LUDB from PhysioNet to a temporary directory if a local copy is unavailable. For an offline run, set `DATA_DIR` to the extracted LUDB `data` directory containing the WFDB records.
 4. Change `example_record_id` to inspect the manual and predicted peaks for any record.
 

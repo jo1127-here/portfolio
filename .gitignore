@@ -1,7 +1,7 @@
 __pycache__/
 .ipynb_checkpoints/
-projects/electrocardiogram-features-and-diagnosis-associations/Data/
-projects/electrocardiogram-features-and-diagnosis-associations/icd_screening_results/
+projects/ecg-diagnosis-associations/Data/
+projects/ecg-diagnosis-associations/icd_screening_results/
 projects/modeling-standard-and-poors-500-returns/causal_feature_matrix.csv
 projects/modeling-standard-and-poors-500-returns/standard_and_poors_500_coefficient_comparison.csv
 projects/mapping-topics-in-a-university-bulletin/interactive-visualization/full_corpus/minilm_embeddings.npy

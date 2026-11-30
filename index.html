@@ -34,11 +34,11 @@
 <h2 id="projects">Selected projects</h2>
 <section class="project-group" id="biomedical"><h3>Biomedical Data Science</h3><p>I start with signals and images, then compare my outputs with clinician annotations or use the features to study clinical associations. These projects span ECG peak detection, ECG–ICD analysis, PET/CT voxel-grid alignment, and lab-test clustering.</p><div class="project-grid"><a class="project-tile" href="#ecg-icd" data-project="ecg-icd">
 <img src="assets/forest.webp" alt="Forest plot of aggregate ECG–ICD effect estimates" width="900" height="517">
-<div class="tile-copy"><p class="eyebrow">Clinical statistics</p><h3>Electrocardiogram Features and Diagnosis Associations</h3><p>Tested how ECG features vary with recorded diagnoses.</p></div>
+<div class="tile-copy"><p class="eyebrow">Clinical statistics</p><h3>ECG Features and Diagnosis Associations</h3><p>Tested how ECG features vary with recorded diagnoses.</p></div>
 </a>
 <a class="project-tile" href="#waveform" data-project="waveform">
 <img src="assets/wave.webp?v=ecg" alt="Annotated waveform from a public LUDB recording" width="900" height="517">
-<div class="tile-copy"><p class="eyebrow">Signal processing</p><h3>Electrocardiogram Waveform Detection</h3><p>Automatically annotated P, R, and T peaks in ECG signals.</p></div>
+<div class="tile-copy"><p class="eyebrow">Signal processing</p><h3>ECG Waveform Detection</h3><p>Automatically annotated P, R, and T peaks in ECG signals.</p></div>
 </a>
 <a class="project-tile" href="#pet-ct" data-project="pet-ct">
 <img src="projects/positron-emission-tomography-and-computed-tomography-alignment/outputs/positron-emission-and-computed-tomography-fusion-preview.png" alt="Aligned PET/CT fusion with ground-truth lesion contours" width="173" height="173">
@@ -107,26 +107,26 @@
 <li><p class="journey-date">Feb – Apr 2024</p><div><h4>Teacher</h4><p class="journey-org">Medical English Program · Duke Kunshan University</p><p>Taught weekly medical English vocabulary lessons to 12 physicians from Kunshan No. 1 and No. 3 Hospitals and developed teaching materials focused on clinical terminology.</p></div></li>
 </ol>
 </section>
-<dialog id="ecg-icd" aria-label="Electrocardiogram Features and Diagnosis Associations"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
-<div><p class="eyebrow">Clinical statistics</p><h2>Electrocardiogram Features and Diagnosis Associations</h2><p class="project-highlight">Screened diagnosis associations with standardized T-wave amplitude using mixed-effects models and false-discovery-rate correction.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/electrocardiogram-features-and-diagnosis-associations">GitHub project</a></div><p id="forest-summary" class="caption"></p></div>
+<dialog id="ecg-icd" aria-label="ECG Features and Diagnosis Associations"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
+<div><p class="eyebrow">Clinical statistics</p><h2>ECG Features and Diagnosis Associations</h2><p class="project-highlight">Screened diagnosis associations with standardized T-wave amplitude using mixed-effects models and false-discovery-rate correction.</p>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/ecg-diagnosis-associations">GitHub project</a></div><p id="forest-summary" class="caption"></p></div>
 <h3 class="output-title">Output</h3>
 <div class="plot"><div class="controls"><label for="forest-filter">Display</label><select id="forest-filter"><option value="all">Top 10 by absolute effect</option><option value="fdr">BH-FDR q &lt; 0.05</option></select></div><canvas id="forest" role="img" aria-label="Forest plot of standardized coefficients and 95 percent confidence intervals"></canvas><output id="forest-info">Hover over a row for its estimate and adjusted q-value.</output><details><summary>Read estimates as a table</summary><table><thead><tr><th>ICD-9</th><th>Estimate</th><th>95% CI</th><th>q</th></tr></thead><tbody id="forest-table"></tbody></table></details></div>
 <p class="result-note">Dots show estimated differences in standardized T-wave amplitude. Horizontal lines are 95% confidence intervals. Use the filter to see which estimates passed the false-discovery-rate threshold. These are associations in the analyzed records.</p>
 <h3 class="output-title">Project details</h3>
 <dl class="project-method"><dt>Background</dt><dd>Once waveform landmarks are available, they can support questions about differences across clinical groups. I focused on T-wave amplitude as one measurable feature and linked repeated ECG measurements to coded diagnoses.</dd><dt>Data</dt><dd>Credentialed PhysioNet clinical data, with ECG-derived measurements and ICD-9 diagnosis codes.</dd><dt>Scope</dt><dd>The forest plot shows selected aggregate estimates and confidence intervals.</dd><dt>Aim</dt><dd>Test which ICD-9 diagnoses are associated with standardized T-wave amplitude.</dd><dt>Challenge</dt><dd>Multiple ECGs can come from the same patient, and testing many diagnoses increases the chance of false discoveries.</dd><dt>Approach</dt><dd>Fit linear mixed-effects models with patient random intercepts for repeated ECGs, then applied BH-FDR correction.</dd><dt>Data availability</dt><dd>The underlying PhysioNet clinical data require authorized access. The repository includes the analysis script and model-level screening results.</dd></dl>
 <div class="related-project"><a href="#waveform">See how P and T peaks are located</a></div></article></dialog>
-<dialog id="waveform" aria-label="Electrocardiogram Waveform Detection"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
-<p class="eyebrow">Signal processing</p><h3>Electrocardiogram Waveform Detection</h3><p class="project-highlight">Evaluated P, R, and T peak detection across 200 LUDB recordings. R-peak F1 reached 98.55% for the intermediate detector.</p>
-<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/electrocardiogram-waveform-detection">GitHub project</a></div>
+<dialog id="waveform" aria-label="ECG Waveform Detection"><form method="dialog" class="dialog-bar"><button>Close project</button></form><article class="card detail-card">
+<p class="eyebrow">Signal processing</p><h3>ECG Waveform Detection</h3><p class="project-highlight">Evaluated P, R, and T peak detection across 200 LUDB recordings. R-peak F1 reached 98.55% for the intermediate detector.</p>
+<div class="links"><a href="https://github.com/jo1127-here/portfolio/tree/main/projects/ecg-waveform-detection">GitHub project</a></div>
 <h3 class="output-title">Output</h3>
 <section aria-labelledby="ecg-example">
 <h4 id="ecg-example">Clinician annotations vs. my detector</h4>
-<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/electrocardiogram_detector_and_clinician_comparison.webp" target="_blank" rel="noopener"><img src="assets/electrocardiogram_detector_and_clinician_comparison.webp" alt="Lead II ECG with clinician annotations above, detector output below, and matching counts"></a></div>
-<figcaption><a class="waveform-full-link" href="assets/electrocardiogram_detector_and_clinician_comparison.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> Single-record comparison. Within ±75 ms, the detector matched 18 P/R/T peaks, with one false positive and one missed peak, both for the T wave.</figcaption></figure>
+<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable ECG figure"><a href="assets/ecg-detection-comparison.webp" target="_blank" rel="noopener"><img src="assets/ecg-detection-comparison.webp" alt="Lead II ECG with clinician annotations above, detector output below, and matching counts"></a></div>
+<figcaption><a class="waveform-full-link" href="assets/ecg-detection-comparison.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> Single-record comparison. Within ±75 ms, the detector matched 18 P/R/T peaks, with one false positive and one missed peak, both for the T wave.</figcaption></figure>
 <h4>Unfiltered ECG · clinician annotations only</h4>
-<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable electrocardiogram figure"><a href="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" target="_blank" rel="noopener"><img src="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" alt="Unfiltered Lead II ECG with clinician-marked P, R and T peaks"></a></div>
-<figcaption><a class="waveform-full-link" href="assets/unfiltered_electrocardiogram_with_clinician_annotations.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> A separate unfiltered recording, shown with clinician annotations only. <a href="https://physionet.org/content/ludb/1.0.1/">PhysioNet LUDB · source and license</a>.</figcaption></figure>
+<figure class="ecg-figure"><div class="waveform-pan" tabindex="0" role="region" aria-label="Scrollable ECG figure"><a href="assets/ecg-raw-clinician.webp" target="_blank" rel="noopener"><img src="assets/ecg-raw-clinician.webp" alt="Unfiltered Lead II ECG with clinician-marked P, R and T peaks"></a></div>
+<figcaption><a class="waveform-full-link" href="assets/ecg-raw-clinician.webp" target="_blank" rel="noopener">Open full-size figure (new tab)</a> A separate unfiltered recording, shown with clinician annotations only. <a href="https://physionet.org/content/ludb/1.0.1/">PhysioNet LUDB · source and license</a>.</figcaption></figure>
 </section>
 <section class="related-project" aria-labelledby="ecg-cohort">
 <h4 id="ecg-cohort">Full LUDB evaluation · 200 records</h4>

@@ -1,4 +1,4 @@
-# Electrocardiogram Features and Diagnosis Associations
+# ECG Features and Diagnosis Associations
 
 
 This project examines exploratory associations between ECG-derived **average T-wave peak amplitude** (`avg_t_peak_val`) and patient-level ICD-9 diagnosis history. The Python workflow integrates repeated ECG observations with diagnosis indicators, fits linear mixed-effects models, applies multiple-testing correction, and visualizes effect estimates.
@@ -45,18 +45,18 @@ This association was nominally significant but **did not meet the BH-FDR q < 0.0
 ```text
 ECG-ICD-Association-Analysis/
 ├── README.md
-├── analyze_electrocardiogram_features_and_diagnosis_associations.py
+├── ecg_diagnosis_analysis.py
 └── outputs/
-    ├── top_ten_diagnosis_associations_forest_plot.png
-    └── diagnosis_association_mixed_effects_screening.csv
+    ├── diagnosis_forest_plot.png
+    └── diagnosis_screening.csv
 ```
 
 This repository contains the complete Python analysis pipeline, project documentation, and selected statistical outputs.
 
 The `outputs/` directory includes:
 
-- **`top_ten_diagnosis_associations_forest_plot.png`**: Forest plot showing the ten largest absolute standardized ICD-9 association estimates with 95% confidence intervals.
-- **`diagnosis_association_mixed_effects_screening.csv`**: Model-level screening results, including standardized coefficients, confidence intervals, p-values, BH-FDR-adjusted q-values, and model diagnostics.
+- **`diagnosis_forest_plot.png`**: Forest plot showing the ten largest absolute standardized ICD-9 association estimates with 95% confidence intervals.
+- **`diagnosis_screening.csv`**: Model-level screening results, including standardized coefficients, confidence intervals, p-values, BH-FDR-adjusted q-values, and model diagnostics.
 
 Raw clinical records, patient identifiers, and patient-level datasets are not publicly distributed. Aggregate outputs should be reviewed for compliance with PhysioNet data use requirements before publication.
 
@@ -78,10 +78,10 @@ Install the required Python libraries:
 pip install numpy pandas matplotlib statsmodels
 ```
 
-Configure the local input paths in `analyze_electrocardiogram_features_and_diagnosis_associations.py`, then execute:
+Configure the local input paths in `ecg_diagnosis_analysis.py`, then execute:
 
 ```bash
-python analyze_electrocardiogram_features_and_diagnosis_associations.py
+python ecg_diagnosis_analysis.py
 ```
 
 The script performs data cleaning, ICD feature engineering, linear mixed-effects modeling, BH-FDR correction, and forest plot visualization. Model results are generated locally in `icd_screening_results/`.
